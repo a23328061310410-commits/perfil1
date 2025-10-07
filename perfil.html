@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
+          integrity="sha384-50oBUHEmvpQ+1lW4y5PTFmhCaXp0Ml5d60M17uH2+nqUivzIebhndOJK28anvf"
+          crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Remy Lebeau</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #FFF0F5 0%, #FFE4E1 100%); /* Soft pastel pink gradient */
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 40px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            font-size: 48px;
+            font-weight: 600;
+            color: #FF69B4; /* Hot pink for heading */
+            text-align: center;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+        .center {
+            display: block;
+            margin: 0 auto;
+            width: 50%;
+            max-width: 500px;
+        }
+        table {
+            width: 900px;
+            max-width: 100%;
+            margin: 0 auto 30px;
+            background: rgba(255, 245, 247, 0.98); /* Soft pastel pink */
+            border-collapse: separate;
+            border-spacing: 0;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        table:hover {
+            transform: translateY(-5px); /* Subtle lift on hover */
+        }
+        th, td {
+            padding: 15px;
+            text-align: left;
+            color: #333;
+            border-bottom: 1px solid #FFB6C1;
+        }
+        th {
+            background: #FFB6C1; /* Lighter pastel pink for headers */
+            color: #333;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        tr:nth-child(even) {
+            background: #FFF5F7; /* Very light pink for alternating rows */
+        }
+        img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border: 8px double #FF69B4; /* Hot pink double border */
+            display: block;
+            margin: 20px auto;
+            transition: transform 0.3s ease;
+        }
+        img:hover {
+            transform: scale(1.05); /* Slight zoom on hover */
+        }
+        hr {
+            border: 1px solid #FF69B4;
+            width: 80%;
+            margin: 30px auto;
+            border-radius: 5px;
+        }
+        p {
+            margin: 8px 0;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        .fa {
+            margin-right: 8px;
+            color: #FF69B4;
+        }
+        .info-header {
+            font-weight: 600;
+            color: #FF69B4;
+            font-size: 18px;
+            padding: 15px;
+            background: #FFE4E1;
+            text-align: center;
+        }
+        .info-label {
+            color: #777;
+            font-weight: 300;
+            font-size: 14px;
+        }
+        .info-value {
+            color: #333;
+            font-weight: 400;
+        }
+        .persona-random {
+            text-align: center;
+            font-style: italic;
+            color: #555;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Los de 5A</h1>
+    <table>
+        <tr>
+            <td>
+              <img src="https://i.pinimg.com/736x/3e/23/21/3e23213c2e8f5c6c3028dc5dbd6dc5e3.jpg" alt="Personaje de One Piece">
+            </td>
+            <td>
+                <p><span class="info-label">Genero:</span> <b class="info-value">Femenino</b></p>
+                <p><span class="info-label">Raza:</span> <b class="info-value">Humano</b></p>
+                <p><span class="info-label">Nacimiento:</span> <b class="info-value">Fecha de 17/03/2008</b></p>
+                <p><span class="info-label">Calle:</span> <b class="info-value">bugambilias</b></p>
+                <p><span class="info-label">Cuidad:</span> <b class="info-value">Reynosa</b></p>
+                <p><span class="info-label">Telefono:</span> <b class="info-value">8992294562</b></p>
+                <p><span class="info-label">Celular:</span> <b class="info-value">8992294562</b></p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="persona-random">Persona Random</td>
+        </tr>
+    </table>
+    <hr>
+    <table>
+        <tr>
+            <td colspan="2" class="info-header">
+                <i class="fa fa-user" aria-hidden="true"></i>INFORMACION BASICA
+                <i class="fa fa-question-circle" aria-hidden="true"></i>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <p class="info-label">Email</p>
+                <p class="info-label">Altura</p>
+                <p class="info-label">Peso</p>
+                <p class="info-label">Color de pelo</p>
+                <p class="info-label">Tipo de sangre</p>
+                <p class="info-label">Signo Zodiacal</p>
+                <p class="info-label">Apellido Materno</p>
+                <p class="info-label">Estado Civil</p>
+                <p class="info-label">Educacion</p>
+                <p class="info-label">Historial de Enfermedades</p>
+            </td>
+            <td>
+                <p class="info-value">a23328061310410@cetis131.edu.mx</p>
+                <p class="info-value">1.53</p>
+                <p class="info-value">53 kg</p>
+                <p class="info-value">negro</p>
+                <p class="info-value">A+</p>
+                <p class="info-value">Pisis</p>
+                <p class="info-value">Rojas</p>
+                <p class="info-value">Soltera</p>
+                <p class="info-value">Preparatoria</p>
+                <p class="info-value">Ninguna enfermedad</p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="info-header">
+                <i class="fa fa-check-square" aria-hidden="true"></i>INFORMACION DE EMPLEADO
+                <i class="fa fa-question-circle" aria-hidden="true"></i>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <p class="info-label">Estado de Empleado</p>
+                <p class="info-label">Salario Mensual</p>
+                <p class="info-label">Ocupacion</p>
+                <p class="info-label">Nombre de la Empresa</p>
+                <p class="info-label">Tamaño de la Empleado</p>
+                <p class="info-label">Industria</p>
+            </td>
+            <td>
+                <p class="info-value">finde semana</p>
+                <p class="info-value">no tengo</p>
+                <p class="info-value">mesera</p>
+                <p class="info-value">no me acuerdo</p>
+                <p class="info-value">100</p>
+                <p class="info-value">no me acuerdo</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
